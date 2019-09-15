@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/luiper79/CS451-Commerce-Bank-Project/blob/master/Documents/Photos/UMKCcommerceBank1.png" width="750" height="450"></p>
