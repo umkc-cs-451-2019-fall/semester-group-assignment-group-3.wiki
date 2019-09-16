@@ -1,1 +1,1 @@
-<p align="center"><img src="https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Photos/UMKCcommerceBank1.png" width="750" height="450"></p>
+<p align="center"><img src="https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-/blob/master/Documents/Photos/UMKCcommerceBank1.png" width="750" height="450"></p>
