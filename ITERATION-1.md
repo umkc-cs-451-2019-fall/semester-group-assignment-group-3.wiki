@@ -13,8 +13,12 @@ We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source co
 
 [Source code Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/tree/master/Source%20Code/CommerceBankWebsite)
 
+We are using Trello photo show below:
+
+<p align="center"><img src="https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Photos/Trello.png" width="750" height="400"></p>
 
 ## **4)Workflow.-**<br/>
+
 
 ## **5)Parameters.-**<br/>
 
