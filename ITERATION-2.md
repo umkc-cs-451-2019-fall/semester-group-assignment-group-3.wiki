@@ -9,7 +9,7 @@ The objectives are show inside excel team estimate efforts link show below , aft
 [Excel Link](https://github.com/luiper79/CS451-Commerce-Bank-Project/blob/master/Documents/Team1_Estimated_Effort.xls)
 
 ## **3)Approaches/Methods.-**<br/>
-We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source code tree master root in the repository, is show below:
+We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source code tree master in the repository, is show below:
 
 [Source code Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/tree/master/Source%20Code/CommerceBankWebsite)
 
