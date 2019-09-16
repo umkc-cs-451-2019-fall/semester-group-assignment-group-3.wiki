@@ -4,7 +4,7 @@
 For this project, our group is conform of 4 students(Parnian Habibi, Daniel Bae, Anh Nguyen, and Luis Usseglio), and this is our first iteration of the project. 
 
 ## **2)Objectives.-**<br/>
-The objectives are show inside excel team estimate efforts link show below , after you need to download the file to be able to open it in Excel.
+The objectives are show inside excel team estimate efforts link show below , after you click on link you need to download the file to be able to open it in Excel.
 
 [Excel Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Team1_Estimated_Effort.xls)
 
