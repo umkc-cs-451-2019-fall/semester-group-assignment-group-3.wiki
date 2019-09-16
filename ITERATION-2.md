@@ -6,7 +6,7 @@ For this second iteration, we accomplished as follow below.
 ## **2)Objectives.-**<br/>
 The objectives are show inside excel team estimate efforts link show below , after you need to download the file to be able to open it in Excel.
 
-[Excel Link](https://github.com/luiper79/CS451-Commerce-Bank-Project/blob/master/Documents/Team1_Estimated_Effort.xls)
+[Excel Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Team1_Estimated_Effort.xls)
 
 ## **3)Approaches/Methods.-**<br/>
 We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source code tree master in the repository, is show below:
