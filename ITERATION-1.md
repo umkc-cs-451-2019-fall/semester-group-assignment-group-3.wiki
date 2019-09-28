@@ -15,7 +15,7 @@ We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source co
 
 ## **4)Workflow for beginning of Iteration 1.-**<br/>
 The work flow is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Photos/group%203%20excel.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-Begin/group%203%20excel.png)
 
 We are using Trello photo show below:
 
