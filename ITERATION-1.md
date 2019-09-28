@@ -13,8 +13,20 @@ We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source co
 
 [Source code Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/tree/master/Source%20Code/CommerceBankWebsite)
 
-## **4)Workflow.-**<br/>
+## **4)Workflow for beginning of Iteration 1.-**<br/>
 The work flow is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Photos/group%203%20excel.png)
+
+We are using Trello photo show below:
+
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-Begin/trello1.png)
+
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-Begin/trello2.png)
+
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-Begin/trello3.png)
+
+## **5)Workflow for ending of Iteration 1.-**<br/>
+The work flow at the end of iteration 1, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Photos/group%203%20excel.png)
 
 We are using Trello photo show below:
