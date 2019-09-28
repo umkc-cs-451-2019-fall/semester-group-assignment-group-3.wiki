@@ -31,12 +31,12 @@ The work flow at the end of iteration 1, it is like the one seen in the picture 
 
 We are using Trello and photos for end of Iteration 1 are show below:
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/trello1.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello1.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/trello2.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello2.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/trello3.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello3.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/trello4.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello4.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/trello5.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello5.png)
