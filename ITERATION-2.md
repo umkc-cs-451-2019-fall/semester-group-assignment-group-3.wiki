@@ -29,7 +29,7 @@ We are using Trello and photos for end of Iteration 2 are show below:
 
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello5.png)
 
-5)Workflow for ending of Iteration 2.-
+5)Workflow for ending of Iteration 2.-<br/>
 The work flow at the end of iteration 2, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Screen%20Shot%202019-10-14%20at%206.25.30%20PM.png)
 
@@ -49,9 +49,4 @@ This are some photos of our progress for Iteration 2.-
 
 
 
-## **5)Parameters.-**<br/>
-
-## **6)Evaluation.-**<br/>
-
-## **7)Conclusion.-**<br/>
 
