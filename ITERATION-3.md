@@ -27,7 +27,7 @@ The work flow at the end of iteration 3, it is like the one seen in the picture 
 
 This are some photos of our progress for Iteration 3.-
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Trello1.png)
+![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration3-End/Iteration3CloseTrello.png)
 
 # **6)Video for ending of Iteration 3.-**<br/>
 
