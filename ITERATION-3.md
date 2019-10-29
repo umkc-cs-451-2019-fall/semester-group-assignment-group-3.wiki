@@ -17,35 +17,21 @@ We managed to create a login, but we still need to put it together with our proj
 The work flow at the end of iteration 1, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Excel-Iter1-End-Image.png)
 
-We are using Trello and photos for end of Iteration 2 are show below:
+We are using Trello and photos for end of Iteration 3 are show below:
 
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello1.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello2.png)
-
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello3.png)
-
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello4.png)
-
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Trello5.png)
-
 5)Workflow for ending of Iteration 2.-<br/>
-The work flow at the end of iteration 2, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
+The work flow at the end of iteration 3, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Screen%20Shot%202019-10-14%20at%206.25.30%20PM.png)
 
 This are some photos of our progress for Iteration 2.-
 
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Trello1.png)
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Trello2.png)
+# **6)Video for ending of Iteration 2.-**<br/>
 
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Trello3.png)
-
-![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration2-End/Trello4.png)
-
-## **6)Video for ending of Iteration 2.-**<br/>
-
-[![ Link for Video Project 1](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/363213075)
+[![ Link for Video Iteration 3](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/363213075)
 
 
 
