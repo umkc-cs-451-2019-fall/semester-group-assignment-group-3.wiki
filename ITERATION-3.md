@@ -14,7 +14,7 @@ We managed to create a login, but we still need to put it together with our proj
 [Source code Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/tree/master/Documents/Iteration3End/Source%20Code/LoginFormWithSession)
 
 ## **4)Workflow Iteration 2 Begins.-**<br/>
-The work flow at the end of iteration 1, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
+The work flow at the end of iteration 3, it is like the one seen in the picture below of our excel spreadsheet that has a link on the top for download.
 ![](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Iteration1-End/Excel-Iter1-End-Image.png)
 
 We are using Trello and photos for end of Iteration 3 are show below:
