@@ -7,21 +7,9 @@ For this third iteration, we accomplished as follow below.
 The objectives are show inside excel team estimate efforts link show below , after you need to download the file to be able to open it in Excel.
 
 [Excel Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Team1_Estimated_Effort.xls)
-## **3)Approaches/Methods.-**<br/>
-We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source code tree master in the repository, is show below:
-
-[Source code Link](# **Welcome to the CS-451/Commerce Bank Project Wiki**<br/>
-
-## **1)Introduction.-**<br/>
-For this second iteration, we accomplished as follow below.
- 
-## **2)Objectives.-**<br/>
-The objectives are show inside excel team estimate efforts link show below , after you need to download the file to be able to open it in Excel.
-
-[Excel Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/blob/master/Documents/Team1_Estimated_Effort.xls)
 
 ## **3)Approaches/Methods.-**<br/>
-We decided to use Visual Studio 2019 with ASP.NET Core. A link, to our source code tree master in the repository, is show below:
+We managed to create a login, but we still need to put it together with our project database. The source code for the session login is shown below. 
 
 [Source code Link](https://github.com/umkc-cs-451-2019-fall/semester-group-assignment-group-3/tree/master/Source%20Code/CommerceBank1)
 
@@ -61,14 +49,4 @@ This are some photos of our progress for Iteration 2.-
 
 
 
-
-)
-
-## **4)Workflow.-**<br/>
-
-## **5)Parameters.-**<br/>
-
-## **6)Evaluation.-**<br/>
-
-## **7)Conclusion.-**<br/>
 
